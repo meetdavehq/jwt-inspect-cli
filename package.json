@@ -1,0 +1,14 @@
+{
+  "name": "jwt-inspect-cli",
+  "version": "1.0.0",
+  "description": "Decode and inspect JWT header/payload and expiry — debug only, no verification",
+  "type": "module",
+  "bin": { "jwt-inspect": "./bin/jwt.js" },
+  "scripts": {
+    "inspect": "node bin/jwt.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": ["jwt", "decode", "inspect", "cli", "debug", "auth"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
