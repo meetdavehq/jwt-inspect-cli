@@ -1,4 +1,4 @@
-# jwt-inspect-cli
+﻿# jwt-inspect-cli
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%3E%3D18-339933?logo=node.js&logoColor=white)](#)
@@ -26,7 +26,7 @@ Developers constantly paste tokens into websites to debug expiry/`sub` claims. O
 ## Installation
 
 ```bash
-git clone https://github.com/Davebot498/jwt-inspect-cli.git
+git clone https://github.com/meetdavehq/jwt-inspect-cli.git
 cd jwt-inspect-cli
 node bin/jwt.js --file=examples/sample.jwt
 ```
@@ -101,6 +101,16 @@ No. Inspection only.
 ## Future improvements
 
 - Colorized expired vs valid  
+
+
+## Author
+
+Built by **Dave** ([@meetdavehq](https://github.com/meetdavehq)) as part of the Build100 challenge.
+
+- Portfolio: [meetdave.space](https://meetdave.space)
+- GitHub: [github.com/meetdavehq](https://github.com/meetdavehq)
+- Email: olumefundavid@gmail.com
+
 
 ---
 

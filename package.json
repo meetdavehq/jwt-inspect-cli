@@ -1,14 +1,38 @@
-{
-  "name": "jwt-inspect-cli",
-  "version": "1.0.0",
-  "description": "Decode and inspect JWT header/payload and expiry — debug only, no verification",
-  "type": "module",
-  "bin": { "jwt-inspect": "./bin/jwt.js" },
-  "scripts": {
-    "inspect": "node bin/jwt.js",
-    "test": "node --test tests/*.test.js"
-  },
-  "keywords": ["jwt", "decode", "inspect", "cli", "debug", "auth"],
-  "license": "MIT",
-  "engines": { "node": ">=18" }
+﻿{
+    "name":  "jwt-inspect-cli",
+    "version":  "1.0.0",
+    "description":  "Decode and inspect JWT header/payload and expiry â€” debug only, no verification",
+    "type":  "module",
+    "bin":  {
+                "jwt-inspect":  "./bin/jwt.js"
+            },
+    "scripts":  {
+                    "inspect":  "node bin/jwt.js",
+                    "test":  "node --test tests/*.test.js"
+                },
+    "keywords":  [
+                     "jwt",
+                     "decode",
+                     "inspect",
+                     "cli",
+                     "debug",
+                     "auth"
+                 ],
+    "license":  "MIT",
+    "engines":  {
+                    "node":  "\u003e=18"
+                },
+    "author":  {
+                   "email":  "olumefundavid@gmail.com",
+                   "url":  "https://meetdave.space",
+                   "name":  "Dave"
+               },
+    "homepage":  "https://meetdave.space",
+    "repository":  {
+                       "type":  "git",
+                       "url":  "https://github.com/meetdavehq/jwt-inspect-cli.git"
+                   },
+    "bugs":  {
+                 "url":  "https://github.com/meetdavehq/jwt-inspect-cli/issues"
+             }
 }
